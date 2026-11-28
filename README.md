@@ -1,8 +1,10 @@
 # The World in One Page — 27 November 2026
 
-[![make.fun bounty](https://make.fun/badge/bounty/news-image-20261127)](https://make.fun/c/news-image-20261127)
-[![make.fun repo](https://make.fun/badge/repo/bro-jack/news-image-20261127)](https://github.com/bro-jack/news-image-20261127)
-[![make.fun referral](https://make.fun/badge/referral/7xkxffzs)](https://make.fun/r/7xkxffzs)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/bro-jack/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/bro-jack/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+
+Referral code: `7xkxffzs` — https://make.fun/r/7xkxffzs
 
 One illustrated front page summing up Friday 27 November 2026's world news:
 the drone strike on Kuwait, Ukraine's warning of a new mass strike, the
